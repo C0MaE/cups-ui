@@ -1,4 +1,4 @@
-# 🖨️ Druckzentrum
+# 🖨️ Print Center
 
 A lightweight **print center for Linux**, backed by CUPS — print, manage the
 queue, administer printers, scan (SANE), check supplies and adjust settings.
